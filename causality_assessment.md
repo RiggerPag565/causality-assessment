@@ -2,7 +2,7 @@
 
 **Author:** Samuel Enrique C. Patoc, Pharmacovigilance Associate in Training
 **Program:** VirtualWorks Pharmacovigilance Internship
-**Case:** [`clinical_trial_case.md`](clinical_trial_case.md), R.D.G., 68 M, on CRD-205
+**Case:** [`patient_case.md`](patient_case.md), R.D.G., 68 M, on CRD-205
 
 > ⚠️ Simulated training case. All details are fictional.
 
