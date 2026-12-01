@@ -16,8 +16,8 @@ The answer file classifies the case as **Possible** and then shows what would ha
 | File | Contents |
 | :--- | :--- |
 | `README.md` | Concepts, scales and thresholds, and trial-specific rules (this file) |
-| [`clinical_trial_case.md`](clinical_trial_case.md) | The subject, study context, medications, lab trend, timeline and outcome |
-| [`causality_assessment_answer.md`](causality_assessment_answer.md) | The assessment: temporal relationship, dechallenge, alternative causes, rechallenge, Naranjo, WHO-UMC and sensitivity analysis |
+| [`patient_case.md`](patient_case.md) | The subject, study context, medications, lab trend, timeline and outcome |
+| [`causality_assessment.md`](causality_assessment.md) | The assessment: temporal relationship, dechallenge, alternative causes, rechallenge, Naranjo, WHO-UMC and sensitivity analysis |
 
 ## Core Concepts
 
