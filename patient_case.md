@@ -1,147 +1,141 @@
-# Clinical Trial Case for Causality Assessment
+# Causality Assessment: Answer
 
 **Author:** Samuel Enrique C. Patoc, Pharmacovigilance Associate in Training
 **Program:** VirtualWorks Pharmacovigilance Internship
-**Data cut:** 27-Nov-2026
+**Case:** [`clinical_trial_case.md`](clinical_trial_case.md), R.D.G., 68 M, on CRD-205 (data cut 27-Nov-2026)
 
-> ⚠️ **SIMULATED CASE FOR TRAINING.** All names, identifiers, drugs, protocols, sponsors and dates are fictional. Subject identifiers are limited to initials, subject ID, age, sex and weight, in line with the Data Privacy Act of 2012 (RA 10173).
+> ⚠️ Simulated training case. All details are fictional.
 
 ---
 
-## Case: Investigational Nonsteroidal MRA (`CRD-205`): Hyperkalaemia and Acute Kidney Injury
+## Bottom line
 
-### 1. Study context
-
-| Item | Detail |
+| Item | Result |
 | :--- | :--- |
-| Protocol | `CRD-205-302`, Phase III, randomized, double-blind, placebo-controlled, event-driven cardiorenal outcomes trial |
-| Investigational product | **CRD-205**, an investigational nonsteroidal mineralocorticoid receptor antagonist (MRA), tablet once daily |
-| Dosing rule | Start 10 mg if eGFR < 60 mL/min/1.73 m² (20 mg if ≥ 60). Up-titrate to 20 mg at the Week 4 visit if K⁺ ≤ 4.8 mEq/L and the study drug has been taken continuously. |
-| Pharmacokinetics (IB) | Elimination half-life about 12 h. Steady state by about Day 3. At 10 mg: expected trough 25–60 ng/mL; expected level 2–4 h after a dose 55–110 ng/mL. |
-| Population | Heart failure with preserved ejection fraction (HFpEF, LVEF ≥ 50%) with CKD (eGFR 25 to < 60). Screening K⁺ ≤ 5.0 mEq/L. |
-| Sponsor / site | Meridian Cardiorenal (fictional) / tertiary hospital trial site, Manila |
-| Blinding | Investigator and subject blinded throughout |
-| Monitoring labs | K⁺ and creatinine at screening, Day 1, Day 8 and Week 4, with PK trough at Day 8 |
-| Protocol safety rules | NSAIDs to be avoided. Subjects told in writing to **hold study drug and call the study hotline** with vomiting, diarrhea or poor oral intake. **Hold study drug** if K⁺ ≥ 5.5 mEq/L or acute kidney injury. **Restart** allowed once K⁺ ≤ 5.0 and creatinine is within 30% of baseline, after approval by the medical monitor. |
-| IB reference information (v4.0) | Hyperkalaemia and decreased eGFR are listed as expected effects of the class. Acute kidney injury is not separately listed. Risk is higher in CKD and with concomitant RAAS blockade. |
+| Events | Hyperkalaemia (K⁺ 5.6 mEq/L) and acute kidney injury (creatinine 1.4 to 2.5 mg/dL, KDIGO stage 1) |
+| **WHO-UMC** | **Possible** |
+| **Naranjo** | **+3 (Possible)** |
+| Why | The timing fits and the drug class causes this. But gastroenteritis with volume depletion, ibuprofen, losartan and furosemide can each push a CKD G3a patient into pre-renal AKI and hyperkalaemia, the dechallenge cannot separate them, and the event **did not recur on rechallenge**. |
 
-### 2. Subject
+---
 
-**R.D.G.** (Subject ID `PH-MNL-031`), 68-year-old man, 79 kg.
+## 1. Four-factor review
 
-**Medical history**
-- HFpEF (LVEF 56%, NYHA class II)
-- CKD G3a (cause: hypertensive nephrosclerosis); no diabetes
-- Hypertension
-- Osteoarthritis of the right knee
-- No prior hyperkalaemia
-- Non-smoker; no alcohol; no herbal supplements; no potassium supplements; no potassium-containing salt substitute
+| Factor | Findings |
+| :--- | :--- |
+| **Drug** | MRA class effect: hyperkalaemia and an early eGFR dip are listed in the IB. Half-life about 12 h. Dose 10 mg. Drug levels were within the expected IB range (trough 41 ng/mL on Day 8; 74 ng/mL 2.5 h post-dose on Day 18), so no accumulation. |
+| **Event** | K⁺ 5.6 with creatinine 1.8× baseline. Pre-renal pattern: BUN:creatinine about 18, fractional excretion of urea 28%, bland sediment, no hydronephrosis, hypotension, 3 kg weight loss. |
+| **Patient** | Age 68, CKD G3a, HFpEF. Already on an ARB and a loop diuretic. High baseline risk of both AKI and hyperkalaemia. |
+| **Clinical course** | Onset Day 18. Recovery in 5 days after four agents were stopped together. Restarted after 11 days off drug, with no recurrence at 15 days. |
 
-### 3. Concomitant medications and exposures
+## 2. Core criteria
 
-| Drug | Dose | Dates | Notes |
-| :--- | :--- | :--- | :--- |
-| Losartan | 50 mg PO OD | 3 years, ongoing | Held 01-Nov to 06-Nov-2026. Resumed 07-Nov at 50 mg by the cardiologist. |
-| Furosemide | 40 mg PO OD | 2 years, ongoing | Held 01-Nov to 06-Nov-2026. Resumed 07-Nov at a **reduced dose of 20 mg OD**. |
-| **Ibuprofen (OTC, self-medicated)** | 400 mg PO TID | 27-Oct to 31-Oct-2026 (5 days) | For knee pain. About 14 tablets by the subject's account. Not reported to the site until the event visit. Stopped 01-Nov. |
-| Paracetamol | 500 mg PO every 6 h as needed | From 03-Nov-2026 | Replaced ibuprofen for knee pain |
+### Temporal relationship: **plausible**
+- Onset on Day 18, within the first 4 weeks when hyperkalaemia from an MRA is typically seen.
+- On Day 8, before any illness, K⁺ had already risen from 4.5 to 4.8 and creatinine from 1.4 to 1.5 mg/dL. This is the expected pharmacodynamic effect and gives the drug a real, if small, role.
+- The acute rise, however, coincides with ibuprofen (from Day 13) and gastroenteritis (from Day 15). The timing fits every suspect, so it does not single out CRD-205.
 
-No trimethoprim, heparin, other RAAS agents, or other NSAIDs.
+### Dechallenge: **confounded**
+- Study drug, losartan, furosemide and ibuprofen were all stopped on the same day, and IV fluids were started.
+- K⁺ and creatinine recovered within 5 days. Washout of CRD-205 (about 5 half-lives, 2.5 days) fits this time course, but so does recovery of renal perfusion after volume repletion and the end of ibuprofen and the diarrhoea.
+- On Day 29, off CRD-205 for 11 days and back on losartan and a halved furosemide dose, K⁺ was 4.5 and creatinine 1.5. The background regimen is stable without the study drug and without precipitants.
+- Improvement did occur after the drug was stopped, but it cannot be attributed to stopping CRD-205 alone.
 
-### 4. Laboratory and PK trend
+### Alternative causes: **present and strong**
+- **Volume depletion** from gastroenteritis on a loop diuretic (weight down 3 kg, hypotension, pre-renal indices).
+- **ARB + loop diuretic + NSAID** is the classic "triple whammy" for pre-renal AKI. ARB and NSAID also raise potassium.
+- **AKI itself** lowers potassium excretion, so hyperkalaemia can follow from the AKI regardless of the MRA.
+- Any of these could plausibly cause both events without the study drug.
 
-| Date | Study day | Creatinine (mg/dL) | eGFR* | K⁺ (mEq/L) | CRD-205 level | Comment |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 15-Oct | Day 1 (pre-dose) | 1.4 | 55 | 4.5 | | Baseline. BP 128/76 mmHg, weight 79 kg. |
-| 22-Oct | Day 8 | 1.5 | 50 | 4.8 | Trough 41 ng/mL | Small expected change. No action. Counselling on NSAIDs and sick-day rules repeated. |
-| **01-Nov** | **Day 18** | **2.5** | **27** | **5.6** | 74 ng/mL (2.5 h post-dose; not a trough) | **Event** |
-| 02-Nov | Day 19 | 1.9 | 38 | 5.1 | | |
-| 03-Nov | Day 20 | 1.6 | 47 | 4.7 | | Discharged |
-| 06-Nov | Day 23 | 1.5 | 50 | 4.4 | | Follow-up visit. Study drug still held. |
-| 12-Nov | Day 29 (Week 4) | 1.5 | 50 | 4.5 | | Off CRD-205 for 11 days, on losartan 50 mg and furosemide 20 mg since 07-Nov. Study drug restarted after this sample. |
-| 19-Nov | Rechallenge Day 8 | 1.6 | 47 | 4.9 | Trough 44 ng/mL | |
-| 26-Nov | Rechallenge Day 15 | 1.6 | 47 | 4.8 | | |
+### Rechallenge: **done, negative**
+- CRD-205 10 mg was restarted on 12-Nov after medical monitor approval. At Day 8 (K⁺ 4.9, creatinine 1.6) and Day 15 (K⁺ 4.8, creatinine 1.6), neither hyperkalaemia nor AKI recurred. Trough levels were normal (44 ng/mL).
+- **What it tells us:**
+  1. The drug alone at 10 mg, on the usual background, does not cause K⁺ ≥ 5.5 or AKI in this subject.
+  2. The small rise on rechallenge (K⁺ 4.5 to 4.9, creatinine 1.5 to 1.6) repeats the expected effect seen on Day 8 (4.5 to 4.8 and 1.4 to 1.5). The drug does act on potassium and creatinine, mildly.
+  3. The precipitants (volume depletion, NSAID) were probably needed for the event to occur.
+- **What it does not tell us:** this was not an identical rechallenge. Furosemide was at half the earlier dose, and there was no NSAID or gastroenteritis. A negative result therefore does not exclude a contributory role of the drug in the original event.
 
-\*eGFR by CKD-EPI 2021 (creatinine), mL/min/1.73 m². PK results were released after sponsor-level unblinding. Values are within the IB expected ranges, so there is no sign of drug accumulation.
+### Response to corrective treatment: **points away from the drug alone**
+- IV fluids and stopping nephrotoxic and potassium-raising co-medications corrected both events, without any potassium-lowering therapy. This fits a pre-renal, hemodynamic mechanism in which potassium follows GFR.
 
-### 5. Timeline of the event
+### Blinding
+- The investigator assessed the case blinded. Sponsor-level unblinding on 04-Nov showed active CRD-205, so a placebo cause is excluded. Naranjo Q6 (placebo response) is still scored 0, because no placebo exposure occurred.
 
-| Date | Study day | Event |
+## 3. Naranjo scale
+
+| # | Question | Answer | Score |
+| :-- | :--- | :--- | :--: |
+| 1 | Previous conclusive reports of this reaction? | Yes (MRA class effect, listed in the IB) | +1 |
+| 2 | Event appeared after the drug was given? | Yes (Day 18) | +2 |
+| 3 | Improved when the drug was discontinued? | Yes, though confounded (see note) | +1 |
+| 4 | Reappeared on readministration? | **No** (restarted 12-Nov, no recurrence at 15 days) | **−1** |
+| 5 | Alternative causes that could on their own explain it? | **Yes** (gastroenteritis with volume depletion, ibuprofen, losartan, furosemide) | **−1** |
+| 6 | Reaction with placebo? | Not done | 0 |
+| 7 | Toxic drug concentration? | No (levels within the expected range) | 0 |
+| 8 | Dose-response relationship? | Not assessable (dose not changed) | 0 |
+| 9 | Similar reaction to the same or similar drug before? | No prior MRA exposure | 0 |
+| 10 | Confirmed by objective evidence? | Yes (serum K⁺, creatinine, ECG) | +1 |
+| | **Total** | | **+3 (Possible, range 1 to 4)** |
+
+**Scoring notes**
+- **Q3:** Naranjo asks only whether the event improved after the drug was stopped, and it did. The confounding is already penalised in Q5, so scoring Q3 as 0 as well would count it twice. If your reviewer prefers 0, the total is **+2**, still Possible.
+- **Q4:** the mild rise in K⁺ and creatinine on rechallenge is not the event itself, so Q4 is scored "No".
+
+## 4. WHO-UMC: **Possible**
+
+- **Reasonable time relationship** to drug intake. Yes.
+- **Could also be explained by disease or other drugs.** Yes, strongly.
+- **Withdrawal information unclear.** Yes (four agents withdrawn together).
+
+**Why not Probable:** Probable requires that the event is *unlikely* to be due to other drugs or disease. Here the opposite is true.
+
+**Why not Unlikely:** the timing is reasonable, the class effect is established, and both Day 8 and the rechallenge show the drug mildly raising potassium and creatinine. A contributory role stays reasonable. The negative rechallenge makes Unlikely a defensible alternative, so the reasoning should be written down.
+
+## 5. Event-level note
+
+In the safety database, hyperkalaemia and acute kidney injury are separate terms and are assessed separately.
+
+- **Hyperkalaemia:** Possible. The class effect, the Day 8 rise and the small rise on rechallenge give the drug a contributory role.
+- **Acute kidney injury:** Possible at the weak end. It is mainly pre-renal, drug levels were normal, and it did not recur on rechallenge. Unlikely is a reasonable grade for this term.
+
+## 6. What would change the classification
+
+| Scenario | Dechallenge | Rechallenge | Alternative causes | WHO-UMC | Naranjo |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **Case as written** (data cut 27-Nov) | Confounded | **Negative** | Present, strong | **Possible** | **+3** |
+| Same case before the rechallenge result (data cut 06-Nov) | Confounded | Not done | Present, strong | Possible | +4 |
+| **A. Clean dechallenge.** No gastroenteritis or ibuprofen; losartan and furosemide unchanged; only the study drug held; K⁺ and creatinine normalise in about 4 days. | Positive, clean | Not done | None found | **Probable** | +7 |
+| **B. Positive rechallenge.** Scenario A, then a restart at 10 mg with K⁺ ≥ 5.5 again within 2 weeks on the same background. | Positive | Positive | None found | **Certain** | +9 (Definite) |
+
+Scoring check: A is +1, +2, +1, 0, +2 (Q5), +1 = +7. B adds +2 for Q4 = +9. The case as written is +1, +2, +1, −1, −1, +1 = +3. Before the rechallenge it was +4.
+
+This shows why a clean dechallenge and a rechallenge matter more than timing alone. Here the negative rechallenge lowered the score by one point and supports the precipitants as the main driver.
+
+## 7. Why the call matters
+
+- **Possible counts as a "reasonable possibility"** in most SOPs. The event is therefore a suspected adverse reaction and goes through seriousness and expectedness review.
+- **Seriousness:** serious (hospitalization).
+- **Expectedness:** hyperkalaemia and decreased eGFR are listed in IB v4.0. Acute kidney injury is not separately listed, so a reviewer should check whether AKI of this severity is covered by the reference safety information. If not, this could be an unexpected serious suspected reaction.
+- **Investigator causality** (blinded) was "possibly related", unchanged after rechallenge. The sponsor does not downgrade it, so our "Possible" agrees with it. Confirm the local rule with Regulatory Affairs.
+- **Protocol deviations** (NSAID use, study drug not held during illness) were recorded and the subject was retrained. They explain part of the confounding and do not change the causality call.
+
+## 8. Information completeness check
+
+| Information needed | Where it is in the case | Status |
 | :--- | :--- | :--- |
-| 15-Oct-2026 | Day 1 | Randomized. First dose of blinded study drug (10 mg). |
-| 22-Oct-2026 | Day 8 | Scheduled labs and PK trough (see above). |
-| 27-Oct-2026 | Day 13 | Started OTC ibuprofen 400 mg TID for right knee pain. Did not tell the site. |
-| 29-Oct-2026 | Day 15 | Acute gastroenteritis: about 4 watery stools a day for 2 days, with nausea but no vomiting, fever or blood. Oral intake about 800 mL/day (usual about 1.5 L). No stool tests. Kept taking study drug, losartan, furosemide and ibuprofen. Did not call the study hotline. |
-| 31-Oct-2026 | Day 17 | Diarrhoea settled. Reduced urine output and lightheadedness on standing. |
-| **01-Nov-2026** | **Day 18** | Last dose of study drug at about 06:30. Unscheduled visit to the site hospital Emergency Department. |
+| Restart decision and rechallenge result | Case, Section 8 | Provided (negative at 15 days) |
+| Week 4 K⁺ and creatinine | Case, Section 4 (12-Nov) | Provided |
+| Ibuprofen doses and dates | Case, Sections 3 and 5 | Provided (400 mg TID, 27 to 31-Oct, about 14 tablets) |
+| Stool and fluid details | Case, Section 5 | Provided |
+| CRD-205 drug levels | Case, Section 4 | Provided (within expected range) |
+| Discharge summary and fluid balance | Case, Section 7 | Provided |
+| Protocol deviations and retraining | Case, Sections 8 and 9 | Provided |
 
-### 6. Findings at presentation (01-Nov-2026)
+Nothing further is needed to classify the case. A later titration to 20 mg, or a recurrence on continued dosing, would be new follow-up information and would require reassessment.
 
-- **Vitals:** BP 98/58 mmHg (baseline 128/76), HR 104/min, orthostatic drop, afebrile, SpO₂ 98% on room air
-- **Examination:** dry mucous membranes, flat neck veins, clear lungs, no edema. Weight 76 kg (3 kg below baseline).
-- **Labs:**
-  - Creatinine 2.5 mg/dL (1.8× baseline; KDIGO stage 1)
-  - BUN 46 mg/dL
-  - **K⁺ 5.6 mEq/L** (non-hemolyzed sample), Na 134 mEq/L, HCO₃⁻ 20 mEq/L
-  - Urine: bland sediment, no casts, fractional excretion of urea 28% (pre-renal pattern)
-- **ECG:** sinus tachycardia, no peaked T waves, no conduction changes
-- **Bedside renal ultrasound:** no hydronephrosis
+## 9. Key teaching points
 
-### 7. Action taken, course and discharge
-
-1. **Study drug** (blinded) held on 01-Nov per protocol (K⁺ ≥ 5.5 and AKI).
-2. **Losartan and furosemide** held. **Ibuprofen** stopped.
-3. **IV 0.9% NaCl** 500 mL over 1 hour, then 75–100 mL/hr for 24 hours (about 2.5 L in total), with daily weights and chest examination because of HFpEF.
-4. **Hyperkalaemia:** no ECG changes, so no IV calcium or insulin-dextrose. Low-potassium diet and 6-hourly K⁺. No potassium binder needed.
-5. **Admitted** to the medical ward from 01-Nov to 03-Nov-2026 (2 nights). Urine output recovered to about 1.2 L/day by 02-Nov.
-
-**Discharge summary (03-Nov-2026)**
-
-| Item | Entry |
-| :--- | :--- |
-| Diagnoses | Pre-renal AKI (KDIGO stage 1); hyperkalaemia (K⁺ 5.6) without ECG changes; acute gastroenteritis (resolved); NSAID use; compensated HFpEF |
-| Weight | 76 kg on admission, 77.5 kg at discharge |
-| Discharge medications | Paracetamol as needed. Losartan, furosemide and study drug on hold pending review. |
-| Instructions | No NSAIDs. Sick-day rules reviewed. Return if urine output falls or symptoms recur. |
-
-### 8. Rechallenge and follow-up
-
-**Why rechallenge was not done earlier**
-- The protocol requires K⁺ ≤ 5.0, creatinine within 30% of baseline, and **medical monitor approval** before a restart.
-- Losartan and furosemide were reintroduced first, so the restart tested the drug on the subject's usual background and one change was made at a time.
-- A restart after a hospitalized AKI is a clinical and safety decision, not a test run to settle causality.
-
-**Sequence**
-
-| Date | Step |
-| :--- | :--- |
-| 06-Nov | Follow-up visit. K⁺ 4.4, creatinine 1.5 (7% above baseline). Two minor protocol deviations recorded (prohibited NSAID; study drug not held during acute illness). Subject retrained on sick-day rules and an OTC drug list, with signed acknowledgement. |
-| 07-Nov | Cardiologist resumed losartan 50 mg and furosemide 20 mg. |
-| 10-Nov | Medical monitor approved restart. Subject agreed after being told the risk (documented). |
-| **12-Nov** | Week 4 labs acceptable (K⁺ 4.5, creatinine 1.5). **CRD-205 10 mg restarted** (no up-titration). |
-| 19-Nov | Rechallenge Day 8: K⁺ 4.9, creatinine 1.6, trough 44 ng/mL. |
-| 26-Nov | Rechallenge Day 15: K⁺ 4.8, creatinine 1.6. **No recurrence of hyperkalaemia or AKI.** Subject continues on study drug. |
-
-**Conditions differ from the event:** furosemide was at half the earlier dose, there was no NSAID, and there was no gastroenteritis or volume depletion.
-
-### 9. Reporting information
-
-| Item | Entry |
-| :--- | :--- |
-| Seriousness (investigator) | Serious: hospitalization |
-| Investigator causality (blinded) | Possibly related to study drug at the time of the event (confounders noted: gastroenteritis, ibuprofen, losartan, furosemide). Unchanged after rechallenge (26-Nov-2026). |
-| Sponsor unblinding | Sponsor safety unblinded the case on 04-Nov-2026 for expedited-reporting assessment: **active CRD-205 10 mg**. Investigator remains blinded. |
-| Outcome | Recovered on 06-Nov-2026 (creatinine 1.5 mg/dL, K⁺ 4.4 mEq/L) |
-| Action taken | Drug withheld 01-Nov to 12-Nov-2026, then restarted |
-| Protocol deviations | NSAID use. Study drug not held during acute illness. Both recorded 06-Nov, subject retrained. |
-
----
-
-## Task
-
-Prepare the causality assessment in `causality_assessment_answer.md`.
-
-1. Review the **temporal relationship**, **dechallenge**, **alternative causes**, **rechallenge** and **response to corrective treatment**.
-2. Score the case with the **Naranjo** scale.
-3. Classify it with the **WHO-UMC** system as Certain, Probable or Possible.
-4. Explain what additional information would change the classification.
+1. Timing alone supports many suspects. It does not make a drug the cause.
+2. When several agents are stopped together, a positive outcome says little about any one of them.
+3. A strong alternative cause lowers the category (Possible instead of Probable), but Possible is still a reportable suspected reaction.
+4. A negative rechallenge counts against the drug, but only as strongly as the rechallenge matches the original conditions. Here it did not.
