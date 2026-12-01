@@ -135,7 +135,7 @@ No trimethoprim, heparin, other RAAS agents, or other NSAIDs.
  
 ## Task
  
-Prepare the causality assessment in `causality_assessment_answer.md`.
+Prepare the causality assessment in `causality_assessment.md`.
  
 1. Review the **temporal relationship**, **dechallenge**, **alternative causes**, **rechallenge** and **response to corrective treatment**.
 2. Score the case with the **Naranjo** scale.
