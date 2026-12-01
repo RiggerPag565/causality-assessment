@@ -3,7 +3,7 @@
 **Author:** Samuel Enrique C. Patoc, Pharmacovigilance Associate in Training
 **Program:** VirtualWorks Pharmacovigilance Internship
 
-> ⚠️ **SIMULATED CASE FOR TRAINING.** The subject, site, sponsor, protocol and investigational drug (CRD-205) are fictional. Nothing here is real patient data.
+> ⚠️ **SIMULATED CASE FOR TRAINING.** The subject, site, sponsor, protocol, and investigational drug (CRD-205) are fictional. Nothing here is real patient data.
 
 ## Overview
 
@@ -99,13 +99,3 @@ WHO-UMC is the most widely used method in industry. Naranjo is used as a cross-c
 4. KDIGO. *Clinical Practice Guideline for Acute Kidney Injury* (2012), for AKI staging.
 5. Inker LA, et al. New creatinine- and cystatin C-based equations to estimate GFR without race (CKD-EPI 2021). *N Engl J Med.* 2021;385:1737–1749.
 6. Wachter RM, Gupta K. *Understanding Patient Safety.* 3rd ed. McGraw-Hill; 2018. Used for general medication-safety and polypharmacy context. Confirm chapter references against your copy.
-
-## Version Notes
-
-This version replaces an earlier three-case draft (VX-402, IMX-710, CRD-205) with a single, improved case, and it completes the information the assessment needs:
-
-- Creatinine and eGFR values corrected to match CKD-EPI 2021
-- Starting dose set by renal function, with pre-event monitoring labs added to show the trend before the illness
-- Investigator kept blinded, with sponsor-level unblinding
-- Rechallenge result, the reasons it was not done earlier, drug levels, Week 4 labs, ibuprofen and stool details, discharge summary and protocol-deviation follow-up all added to the case
-- Naranjo updated to +3 (Q4 scored "No" after the negative rechallenge), with scoring notes, a sensitivity table, and an information completeness check
