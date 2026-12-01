@@ -16,7 +16,7 @@ The answer file classifies the case as **Possible** and then shows what would ha
 | File | Contents |
 | :--- | :--- |
 | `README.md` | Concepts, scales and thresholds, and trial-specific rules (this file) |
-| [`patient_case.md`](patient_case.md) | The subject, study context, medications, lab trend, timeline and outcome |
+| [`patient_case.md`](patient_case.md) | The subject, study context, medications, lab and drug-level trend, timeline, rechallenge, discharge summary and outcome |
 | [`causality_assessment.md`](causality_assessment.md) | The assessment: temporal relationship, dechallenge, alternative causes, rechallenge, Naranjo, WHO-UMC and sensitivity analysis |
 
 ## Core Concepts
@@ -31,7 +31,7 @@ The answer file classifies the case as **Possible** and then shows what would ha
 
 | Factor | What to look at |
 | :--- | :--- |
-| **Drug** | Mechanism, known class effects, whether the event is listed in the Investigator's Brochure (IB), half-life, dose, concomitant medicines |
+| **Drug** | Mechanism, known class effects, whether the event is listed in the Investigator's Brochure (IB), half-life, dose, drug levels, concomitant medicines |
 | **Event** | Exact clinical picture, objective confirmation (labs, imaging), how specific the event is to the drug |
 | **Patient** | Comorbidities, organ function, predisposing factors, past reactions to similar drugs, genetics |
 | **Clinical course** | Timing, dechallenge, rechallenge, response to corrective treatment |
@@ -41,7 +41,7 @@ The answer file classifies the case as **Possible** and then shows what would ha
 1. **Temporal relationship:** did the event start *after* the drug, in a biologically plausible time?
 2. **Dechallenge:** did the event improve when the drug was stopped or reduced? Check whether other things changed at the same time.
 3. **Alternative causes:** can the underlying disease, another drug or an environmental trigger explain the event?
-4. **Rechallenge:** did the event come back when the drug was restarted? It is often unethical or not done.
+4. **Rechallenge:** did the event come back when the drug was restarted? It is often unethical or not done, and when it is done the conditions must match the original event to be informative.
 5. **Response to corrective treatment:** does the response to treatment point to the drug or to another mechanism?
 
 ## Scales
@@ -85,11 +85,11 @@ WHO-UMC is the most widely used method in industry. Naranjo is used as a cross-c
 | :--- | :--- |
 | Drug | CRD-205 (investigational nonsteroidal MRA), Phase III, double-blind, placebo-controlled |
 | Subject | R.D.G., 68 M, HFpEF and CKD G3a, on losartan and furosemide |
-| Events | Hyperkalaemia (K 5.6 mEq/L) and acute kidney injury (creatinine 1.4 to 2.5 mg/dL) on Day 18 |
+| Events | Hyperkalaemia (K⁺ 5.6 mEq/L) and acute kidney injury (creatinine 1.4 to 2.5 mg/dL) on Day 18 |
 | Confounders | Acute gastroenteritis, OTC ibuprofen, losartan, furosemide |
 | Dechallenge | Confounded (four agents stopped at once, IV fluids given) |
-| Rechallenge | Not done |
-| **Classification** | **Possible** (WHO-UMC), Naranjo **+4** |
+| Rechallenge | **Done, negative** (restarted 12-Nov at 10 mg, no recurrence at 15 days; conditions not identical) |
+| **Classification** | **Possible** (WHO-UMC), Naranjo **+3** |
 
 ## References
 
@@ -99,3 +99,13 @@ WHO-UMC is the most widely used method in industry. Naranjo is used as a cross-c
 4. KDIGO. *Clinical Practice Guideline for Acute Kidney Injury* (2012), for AKI staging.
 5. Inker LA, et al. New creatinine- and cystatin C-based equations to estimate GFR without race (CKD-EPI 2021). *N Engl J Med.* 2021;385:1737–1749.
 6. Wachter RM, Gupta K. *Understanding Patient Safety.* 3rd ed. McGraw-Hill; 2018. Used for general medication-safety and polypharmacy context. Confirm chapter references against your copy.
+
+## Version Notes
+
+This version replaces an earlier three-case draft (VX-402, IMX-710, CRD-205) with a single, improved case, and it completes the information the assessment needs:
+
+- Creatinine and eGFR values corrected to match CKD-EPI 2021
+- Starting dose set by renal function, with pre-event monitoring labs added to show the trend before the illness
+- Investigator kept blinded, with sponsor-level unblinding
+- Rechallenge result, the reasons it was not done earlier, drug levels, Week 4 labs, ibuprofen and stool details, discharge summary and protocol-deviation follow-up all added to the case
+- Naranjo updated to +3 (Q4 scored "No" after the negative rechallenge), with scoring notes, a sensitivity table, and an information completeness check
